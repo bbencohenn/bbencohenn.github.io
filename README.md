@@ -1,7 +1,7 @@
 # bencohen.com.au
 
-Personal site of Ben Cohen. Static [Astro](https://astro.build) site, edited through a
-git-based admin panel ([Sveltia CMS](https://sveltiacms.app)), hosted free on Cloudflare.
+Personal site. Static [Astro](https://astro.build) site, edited through a
+git-based admin panel ([Sveltia CMS](https://sveltiacms.app)), hosted on Cloudflare.
 
 - **Every page is plain HTML.** Recruiters' tools and search engines read everything; JavaScript only adds the theme toggle, the hash demo and a live "now" marker on the timeline.
 - **No server, no database, no login form.** The admin panel is a static app that commits to this repo through the GitHub API. Cloudflare rebuilds and deploys on every commit (about a minute).
@@ -10,8 +10,8 @@ git-based admin panel ([Sveltia CMS](https://sveltiacms.app)), hosted free on Cl
 ## Project layout
 
 ```
-src/content/            ← everything you edit (the admin panel writes here)
-  posts/<slug>/index.md   blog posts; images sit next to the post
+src/content/            ← the admin panel writes here
+  posts/<slug>/index.md   blog posts
   categories/*.json       writing categories
   projects/<slug>/index.md
   timeline/<slug>/index.md
