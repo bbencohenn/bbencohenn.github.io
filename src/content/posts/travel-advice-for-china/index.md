@@ -44,4 +44,4 @@ The whole North of China is at its best around October. Gingko trees, cool morni
 
 Lovely but short, and northern China gets dust and wind in March and early April. Wuhan's cherry blossoms are usually in late March.
 
-![](20261230-170000.webp "Wuhan's cherry blossoms at sunrise in late March ")
+![](20261230-170000.webp "Wuhan's cherry blossoms at sunrise in late March")
