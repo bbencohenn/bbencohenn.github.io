@@ -239,7 +239,7 @@ Usually 3+2 seating, perfectly comfortable, what I took 95% of the time
 
 2+2 seating, a bit more legroom, maybe like 50-60% more expensive. Worth it on a long leg if it’s cheap enough
 
-### 上午做 Business Class
+### 上午做/商务座 Business Class
 
 Seats that recline full flat. Very nice, but can be very expensive. I did it once when it was extremely cheap, and it was very very comfortable. 
 
@@ -938,7 +938,7 @@ It is hot and humid most of the year. November to February is the comfortable wi
 
 ![](20261230-182348.webp)
 
-# Shenzhen 甚至
+# Shenzhen 深圳
 
 ![](20261230-182438.webp)
 
@@ -1052,7 +1052,7 @@ Altitude sickness isn't about fitness and being 22 doesn't protect you. I was fi
 
 ![](20261230-183124.webp)
 
-# Shigatse 日嘎则
+# Shigatse 日喀则
 
 ![](20261230-183146.webp)
 
@@ -1134,7 +1134,7 @@ Tropical island, like China’s Hawaii. Sanya is like the Gold Coast, in both go
 
 In eastern Guangdong, FANTASTIC FOOD!!! Not too much else to it.
 
-# Fujian 附件
+# Fujian 福建
 
 The tulou roundhouses and Xiamen/Gulangyu
 
