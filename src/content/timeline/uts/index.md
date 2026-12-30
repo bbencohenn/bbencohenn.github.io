@@ -3,7 +3,7 @@ title: UTS
 place: Ultimo, NSW
 start: 2024-02-01
 ongoing: true
-planned_end: 2027-06-30
+planned_end: 2027-11-01
 colour: '#0008ff'
 summary: Bachelor of Computing Science (Honours), cybersecurity and networking major. Expected to finish in 2027.
 kind: study
