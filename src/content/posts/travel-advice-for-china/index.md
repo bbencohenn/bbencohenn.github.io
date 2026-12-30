@@ -58,6 +58,8 @@ Hot and wet pretty much everywhere. Chongqing and Wuhan are famously brutal. The
 
 Beijing sits around freezing, and is dry and clear and quite beautiful, but outdoor sites can be a little bleak. Anywhere south of the Yangtze is a bit of a trap, because buildings there (especially anything older than 20ish years) usually don't have central heating. Shanghai at 4 degrees indoors with no central heating feels colder than Beijing at -10 degrees tbh
 
+![](20261230-183657.webp "Outside my apartment in early March")
+
 ## Times to actively avoid
 
 ### Spring Festival (Lunar New Year) 春节
