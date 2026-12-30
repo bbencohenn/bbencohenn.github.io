@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
+import Toc from '../../components/Toc.astro';
 import { getPosts, getCategories, digest, fmtDate, readingTime, safeKey, type Post } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -19,7 +20,7 @@ interface Props {
 }
 
 const { post, newer, older } = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
 const d = post.data;
 const categories = await getCategories();
 const cat = categories.find((c) => c.id === d.category);
@@ -56,6 +57,7 @@ const jsonLd = {
           <div><dt>Reading time</dt><dd>{minutes} min</dd></div>
           <div><dt>Id</dt><dd>{digest(post.id)}</dd></div>
         </dl>
+        <Toc headings={headings} />
       </aside>
       <div class="article-body">
         {

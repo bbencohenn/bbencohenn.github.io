@@ -3,7 +3,7 @@
 Personal site. Static [Astro](https://astro.build) site, edited through a
 git-based admin panel ([Sveltia CMS](https://sveltiacms.app)), hosted on Cloudflare.
 
-- **Every page is plain HTML.** Recruiters' tools and search engines read everything; JavaScript only adds the theme toggle, the hash demo and a live "now" marker on the timeline.
+- **Every page is plain HTML.** Recruiters' tools and search engines read everything; JavaScript only adds the theme toggle, the hash demo, smooth scrolling in post contents lists and a live "now" marker on the timeline.
 - **No server, no database, no login form.** The admin panel is a static app that commits to this repo through the GitHub API. Cloudflare rebuilds and deploys on every commit (about a minute).
 - **Strict security headers** (`public/_headers`): a Content-Security-Policy with `script-src 'self'` and `style-src 'self'`, HSTS, and no third-party requests. Fonts are self-hosted. `npm run build` fails if any page would break the policy.
 

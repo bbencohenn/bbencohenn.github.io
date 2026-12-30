@@ -1,0 +1,31 @@
+---
+// Table of contents for long posts. Sits under the metadata in the left
+// margin. Plain anchor links: public/js/site.js adds the scroll animation,
+// highlights the current section and opens the list on wide screens.
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+  headings: MarkdownHeading[];
+}
+
+const { headings } = Astro.props;
+// Some posts start at # and some at ##, so indent from the post's own top level.
+const top = Math.min(...headings.map((h) => h.depth));
+---
+
+{
+  headings.length > 2 && (
+    <nav class="toc" aria-label="Table of contents" data-toc>
+      <details>
+        <summary>Contents</summary>
+        <ol data-toc-list>
+          {headings.map((h) => (
+            <li class={`toc-l${Math.min(h.depth - top, 3)}`}>
+              <a href={`#${h.slug}`}>{h.text}</a>
+            </li>
+          ))}
+        </ol>
+      </details>
+    </nav>
+  )
+}

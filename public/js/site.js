@@ -1,6 +1,7 @@
 // bencohen.com.au: progressive enhancement.
 // The site is fully readable without this file. It adds the theme toggle,
-// the live SHA-256 demo, and keeps the timeline's "now" marker current.
+// the live SHA-256 demo, smooth scrolling and section tracking for post
+// contents lists, and keeps the timeline's "now" marker current.
 (function () {
   'use strict';
 
@@ -309,10 +310,151 @@
     });
   }
 
+  // ---------------------------------------------------------------- contents list
+  // The links work as plain anchors without this. It animates the jump, marks
+  // the section being read, and keeps that entry in view in long lists.
+  function setupToc() {
+    var toc = document.querySelector('[data-toc]');
+    if (!toc) return;
+    var list = toc.querySelector('[data-toc-list]');
+    var entries = [];
+    toc.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      var heading = document.getElementById(decodeURIComponent(link.getAttribute('href').slice(1)));
+      if (heading) entries.push({ link: link, heading: heading });
+    });
+    if (!entries.length) return;
+
+    // Open in the margin, closed when it would push the post down.
+    var wide = matchMedia('(min-width: 960px)');
+    var details = toc.querySelector('details');
+    var fit = function () {
+      details.open = wide.matches;
+    };
+    fit();
+    wide.addEventListener('change', fit);
+
+    var active = null;
+    var frame = 0; // running scroll animation
+    var pinnedAt = null; // where the last animation landed
+
+    function setActive(entry) {
+      if (entry === active) return;
+      if (active) active.link.removeAttribute('aria-current');
+      active = entry;
+      if (entry) entry.link.setAttribute('aria-current', 'true');
+      reveal();
+    }
+
+    // Scrolls the list only, never the page.
+    function reveal() {
+      if (!details.open) return;
+      if (!active) {
+        list.scrollTop = 0;
+        return;
+      }
+      var box = list.getBoundingClientRect();
+      var r = active.link.getBoundingClientRect();
+      if (r.top >= box.top + 8 && r.bottom <= box.bottom - 8) return;
+      list.scrollTo({
+        top: list.scrollTop + r.top - box.top - list.clientHeight / 3,
+        behavior: reducedMotion() ? 'auto' : 'smooth',
+      });
+    }
+
+    function gap(heading) {
+      return parseFloat(getComputedStyle(heading).scrollMarginTop) || 0;
+    }
+
+    function track() {
+      if (frame) return;
+      // The last headings can't always reach the top of the window, so keep
+      // the clicked one marked until the reader scrolls away.
+      if (pinnedAt !== null && Math.abs(window.scrollY - pinnedAt) < 2) return;
+      pinnedAt = null;
+      var line = gap(entries[0].heading) + 8;
+      var lo = 0;
+      var hi = entries.length;
+      while (lo < hi) {
+        var mid = (lo + hi) >> 1;
+        if (entries[mid].heading.getBoundingClientRect().top <= line) lo = mid + 1;
+        else hi = mid;
+      }
+      setActive(lo ? entries[lo - 1] : null);
+    }
+
+    function stop() {
+      cancelAnimationFrame(frame);
+      frame = 0;
+    }
+
+    function glide(entry) {
+      stop();
+      pinnedAt = null;
+      setActive(entry);
+      var heading = entry.heading;
+      var from = window.scrollY;
+      var target = function () {
+        var max = root.scrollHeight - window.innerHeight;
+        return Math.max(0, Math.min(max, heading.getBoundingClientRect().top + window.scrollY - gap(heading)));
+      };
+      var finish = function () {
+        frame = 0;
+        window.scrollTo(0, target());
+        pinnedAt = window.scrollY;
+        // Tab carries on from the heading rather than from the list.
+        heading.setAttribute('tabindex', '-1');
+        heading.focus({ preventScroll: true });
+      };
+      if (reducedMotion()) return finish();
+
+      // Longer jumps take a little longer, but never drag.
+      var ms = Math.min(1200, 450 + Math.abs(target() - from) * 0.08);
+      var start = performance.now();
+      var step = function (now) {
+        var t = Math.max(0, Math.min(1, (now - start) / ms));
+        if (t === 1) return finish();
+        var eased = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+        window.scrollTo(0, from + (target() - from) * eased);
+        frame = requestAnimationFrame(step);
+      };
+      frame = requestAnimationFrame(step);
+    }
+
+    entries.forEach(function (entry) {
+      entry.link.addEventListener('click', function (e) {
+        if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        var hash = entry.link.getAttribute('href');
+        if (entry.link.hash !== location.hash) history.pushState(null, '', hash);
+        glide(entry);
+      });
+    });
+
+    // The reader can always take over mid-animation.
+    ['wheel', 'touchstart', 'pointerdown', 'keydown', 'popstate'].forEach(function (type) {
+      window.addEventListener(type, stop, { passive: true });
+    });
+
+    var queued = false;
+    var queue = function () {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(function () {
+        queued = false;
+        track();
+      });
+    };
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    details.addEventListener('toggle', reveal);
+    track();
+  }
+
   function init() {
     setupTheme();
     setupHash();
     setupTimeline();
+    setupToc();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
