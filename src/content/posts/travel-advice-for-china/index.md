@@ -11,6 +11,8 @@ I spent the first half of 2026 living in Beijing on exchange at 北京理工大�
 
 My mandarin is at a decent conversational level, which completely changes how you experience Chia. I'll point out as we go where having a bit of the language is necessary, but most of this stuff applies even if you don't speak a word.
 
+_worth noting that all photos included here were taken by me :)_
+
 **Two disclaimers:**
 
 1. China changes VERY quickly! Some of the things I describe may have already changed, especially anything involving apps/VPNs.
@@ -45,3 +47,31 @@ The whole North of China is at its best around October. Gingko trees, cool morni
 Lovely but short, and northern China gets dust and wind in March and early April. Wuhan's cherry blossoms are usually in late March.
 
 ![](20261230-170000.webp "Wuhan's cherry blossoms at sunrise in late March")
+
+### Summer
+
+Hot and wet pretty much everywhere. Chongqing and Wuhan are famously brutal. They both get called "火炉 (furnace) cities". Go north or go up: Inner Mongolia, Xinjiang, Tibet, and Dongbei are all at their best in summer (but still very hot).
+
+![](20261230-170600.webp "An oasis in 甘肃省 during summer")
+
+### Winter
+
+Beijing sits around freezing, and is dry and clear and quite beautiful, but outdoor sites can be a little bleak. Anywhere south of the Yangtze is a bit of a trap, because buildings there (especially anything older than 20ish years) usually don't have central heating. Shanghai at 4 degrees indoors with no central heating feels colder than Beijing at -10 degrees tbh
+
+## Times to actively avoid
+
+### Spring Festival (Lunar New Year) 春节
+
+Usually late January or early February depending on the year.
+
+It's the largest annual human migration on the planet. Trains sell out weeks ahead, and half the small restaurants and shops shut for a week or two. The atmosphere is absolutely incredible but logistics can be really tricky.
+
+![](20261230-171111.webp "西安春节，2026年2月")
+
+### 国庆节 Golden Week / National Day
+
+First week of October
+
+Everywhere is completely full. Same deal as 春节, it can be extremely difficult to navigate logistics, get through crowds, etc.
+
+Also busy: Labour Day in early May, Qingming in early April, and Mid-Autumn 中秋节 which often runs into Golden Week.
