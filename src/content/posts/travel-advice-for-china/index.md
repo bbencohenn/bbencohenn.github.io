@@ -75,3 +75,137 @@ First week of October
 Everywhere is completely full. Same deal as 春节, it can be extremely difficult to navigate logistics, get through crowds, etc.
 
 Also busy: Labour Day in early May, Qingming in early April, and Mid-Autumn 中秋节 which often runs into Golden Week.
+
+# Your phone!!!
+
+I can't stress this enough: your phone is literally your lifeline in China. It acts as your wallet, train ticket, translation tool, map, and menu. If your battery dies halfway through the day, you're going to be in a spot of trouble. Grab a sturdy power bank and bring it everywhere.
+
+Quick heads-up: airport security in China will straight-up confiscate power banks that lack clear manufacturing labels or the official 3C mark, especially on domestic flights and flights leaving the country.
+
+# Getting online
+
+Three options:
+
+1. International roaming with your Aussie telco: zero setup required, and it generally works fine around 75% of the time.
+2. A travel eSIM: Airalo is super reliable. It usually routes data through Hong Kong or Singapore, which handily bypasses the Great Firewall so you can use your normal apps.
+3. A local Chinese SIM (China Mobile 中国移动, Unicom 联通, or Telecom 电信): by far the cheapest option with brilliant regional coverage. You'll need to present your passport at a store to set it up, and you will be behind the firewall.
+
+VPNs are constantly changing. The only one I can recommend as consistently working is Astrill, it’s expensive and not worth getting on mobile, it only really works well on a computer. But it’s pretty much the only VPN that’s built for bypassing the Great Firewall that’s actually consistently kept running and hasn’t been shut down by the government over the last decade or two.
+
+# What’s blocked?
+
+- Google (all of it, including maps, Gmail, drive, etc).
+- Instagram
+- Facebook
+- WhatsApp
+- X/Twitter
+- Youtube
+- Reddit
+- Dropbox
+- Notion
+- Most Western news 
+- LOTS more
+
+Apple and Microsoft services generally run without issues, and Bing works fine for quick searches.
+
+If you use Gmail for login verifications, set up an alternate contact method before flying out. Getting locked out of an account because the security email went to a blocked inbox makes for a stressful afternoon.
+
+# Apps
+
+## 支付宝 Alipay
+
+Payments, plus a surprisingly good all-in-one with transport, tickets, and a translator.
+
+## 微信 WeChat
+
+Messaging, payments, ordering food, navigation, and literally everything you can and can’t imagine. I even paid my rent through WeChat while I was living there. It’s also the main social layer for literally everyone
+
+## 高德地图 Amap
+
+The maps app I’d actually use. It has an English mode (albeit it’s a little restricted).
+
+## 百度地图 Baidu Maps
+
+The other main map app. Amap is better for foreigners, but in my experience Baidu is better for actually finding small local restaurants, etc
+
+## 滴滴出行 DiDi
+
+Ride-hailing, like Chinese Uber. There’s both a general DiDi app and a Chinese DiDi app - you should be using the Chinese version if you’re in China. You can also use DiDi through Alipay in English.
+
+## 美团 Meituan
+
+Food delivery, restaurant bookings, bikes, cinema tickets, and so on. Only available in Chinese.
+
+## 大众点评 Dianping
+
+Restaurant reviews. Chinese version of Yelp, and much more helpful than Google would be.
+
+## 携程 Trip.com
+
+Trains, flights, hotels, etc. All bookable in English with a foreign card
+
+## 小红书 Xiaohongshu/Rednote
+
+Where young Chinese people actually go to find recommendations. Image-heavy, needs some language skill.
+
+## Google Translate
+
+Download Chinese (Simplified) offline before you go, since the app itself is blocked but offline mode would still work. 
+
+**A note on WeChat:** It’s not really optional. It’s how you add people, get into restaurant menus, how group chats for tours work, etc. Get someone to add you as a friend early on, because new accounts (especially those outside China) sometimes need an existing user to vouch for them during registration. If you can get a mate who’s already got an account to scan you in before you leave Australia, do that.
+
+# Money
+
+China went cashless harder and faster than anywhere else I've been. Not "tap your card" cashless, QR code cashless. Street vendors, temple donation boxes, buskers, the bloke selling roasted sweet potatoes out of an oil drum in winter, all of them have a printed QR code.
+
+## Alipay and WeChat Pay
+
+Both now let foreigners link an international Visa, Mastercard or Amex without a Chinese bank account, and it genuinely works. Set them up at home: download, register with your Australian number, verify your identity with a photo of your passport, link the card. The verification takes a day or two sometimes, so don't leave it to the airport.
+
+Things to know:
+
+- Small transactions (roughly under 200元) usually have no fee. Above that you'll typically cop around 3%, charged by the platform. Annoying but survivable.
+- There are caps. Roughly 50,000元 per day and limits per transaction, which no tourist is going to hit.
+- You can't send money to other people, receive red packets 红包, or use most of the investment and banking features. That's a capital controls thing, not a bug.
+- Install **both**. Occasionally one of them fails to authorise a foreign card at a particular merchant and the other goes through. I've watched this happen plenty of times.
+- Alipay's "Transport" section does metro QR codes for most major cities, which saves buying a card.
+
+## Cash
+
+Still carry some. I'd take 500–1,000元 in notes as a buffer. If you're in any very rural areas, small guesthouses, and some parts of the far West, it's necessary. If your phone dies, you'll definitely want to have some cash handy
+
+Be warned that some places genuinely can't make change any more because they haven't handled cash in years. Try to break big notes at supermarkets.
+
+Counterfeit 100元 notes exist but are much less of a problem than they used to be, largely because nobody uses cash.
+
+## ATMs and cards
+
+Bank of China and ICBC ATMs reliably take foreign cards. Look for the Union Pay, Visa or Mastercard logos. Expect a fee from both ends. Your physical card is close to useless in shops outside international hotels and airports, so don't plan around it.
+
+Tell your bank you're travelling. Australian banks love to block cards for Chinese transactions.
+
+## Rough COSTS
+
+China is cheaper than Australia for almost everything except imported goods and flash hotels. A sample of what I was paying in 2026, in yuan (1元 is roughly $0.20 AUD, check the exchange rate):
+
+| **Thing** | **Typical Price (元)** |
+| Bowl of noodles at a local joint | 10-20 |
+| Full sit-down meal for two with beers | 80-100 |
+| Metro ride | 3-6 |
+| 20-minute DiDi | 20-30 |
+| Shared bike, 30 min ride | 1-3 |
+| High speed train, Beijing to Shanghai, 2nd class | \~450 |
+| Decent mid-range hotel room in a Tier 1 city | 250-350 |
+| Hostel dorm bed | 50-100 |
+| Bottle of water from a shop | 1-2 |
+| Big museum or temple entry | Often free, otherwise maybe 30-80 |
+
+## Tipping
+
+Don’t do it. It’s not a thing, and in a normal restaurant it will cause confusion more than anything else. Some people may even be insulted if you try to offer them a tip. Tour guides and drivers on organised tours are the exception, and even then it’s still not expected.
+
+# Getting around the country
+
+## High-speed rail (高铁) and why you should use it
+
+[![](railway.webp)](https://www.travelchinaguide.com/china-trains/railway-map.htm)
