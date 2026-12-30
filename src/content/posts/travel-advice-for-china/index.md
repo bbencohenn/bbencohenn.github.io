@@ -864,6 +864,8 @@ Food here is the best reason to come, honestly. 肉夹馍 ròujiāmó (the "Chin
 
 # Wuhan 武汉
 
+![](20261230-181602.webp)
+
 Big, sprawling, three cities merged into one across the Yangtze and the Han. Not a classic tourist destination and I enjoyed it a lot anyway.
 
 - Yellow Crane Tower 黄鹤楼. Reconstructed, so purists sniff at it, but it's a famous site in Chinese poetry and the view over the river is big.
@@ -877,6 +879,8 @@ Big, sprawling, three cities merged into one across the Yangtze and the Han. Not
 It is punishingly hot and humid in summer. I'd avoid July and August.
 
 # Chongqing 重庆
+
+![](20261230-181631.webp)
 
 The strangest and most memorable city in China. It's built on steep hills where the Yangtze and Jialing rivers meet, so the whole thing is stacked vertically. Roads run over the tops of buildings. You can enter a building at street level, take a lift up 20 floors, and come out at street level again on a different street.
 
@@ -894,9 +898,11 @@ Also: Dazu Rock Carvings 大足石刻 are a couple of hours out and are an extra
 
 # Chengdu 成都
 
-The easy-going one. Chengdu has a self-image as the place where people actually enjoy their lives rather than grinding, and it mostly lives up to it. Two to three days, plus side trips. Chengdu is also especially known across China for its thriving queer community, there are plenty of spots across the city to explore if you’re interested!
+![](20261230-181732.webp)
 
-- The pandas 大熊猫. Chengdu Research Base is the accessible one. Go at opening (7:30-8am) because pandas are active in the morning and asleep by 10. Dujiangyan base is further out, quieter and better if you've got the time.
+The easy-going one. Chengdu has a self-image as the place where people actually enjoy their lives rather than grinding, and it mostly lives up to it. Two to three days, plus side trips. Chengdu is also especially known across China for its thriving queer community, & there are plenty of spots across the city to explore if you’re interested!
+
+- The pandas 大熊猫. Chengdu Research Base is the accessible one. Go at opening (7:30-8am) because pandas are active in the morning and asleep by 10. Dujiangyan base is further out, quieter and better if you've got the time. _Note on ethics: the Chengdu Research Base operates as a non-profit conservation and research institution. They prohibit holding, petting, or performing tricks. They provide captive breeding, veterinary care, and habitat restoration that has helped shift wild giant pandas from "Endangered" to "Vulnerable" on international conservation lists. Visitor admission supports facility operations, public awareness, and conservation messaging. Unfortunately, even well-run enclosures cannot replicate thousands of acres of mountain bamboo forest or natural wild behaviour._ 
 - Teahouses. The one at Heming Teahouse 鹤鸣茶社 in People's Park 人民公园 is the classic: bamboo chairs, bottomless tea, old blokes playing mahjong, and ear-cleaners wandering around with little metal tools offering their services. Sit for two hours. This is the whole point of Chengdu.
 - Wenshu Monastery 文殊院, an active Buddhist temple with a vegetarian restaurant and a teahouse in the grounds. Much calmer than the tourist streets.
 - Kuanzhai Alley 宽窄巷子 and Jinli 锦里 are both restored old-street tourist zones. Pretty, commercial, worth an hour.
@@ -905,3 +911,237 @@ The easy-going one. Chengdu has a self-image as the place where people actually 
 Side trips: Leshan Giant Buddha 乐山大佛, a 71-metre Buddha carved into a cliff, about 1.5 hours by train. Mount Emei 峨眉山, a sacred Buddhist mountain with aggressive monkeys, doable as a long day or better as an overnight. Jiuzhaigou 九寨沟 is much further and needs its own two or three days.
 
 Food: this is the heartland. 麻婆豆腐, 回锅肉, 夫妻肺片, 担担面, 钟水饺, and 串串香 chuànchuànxiāng, which is skewer hotpot where you pay by the stick at the end. The numbing peppercorn sensation 麻 má is the thing to come for.
+
+# The south: Guangzhou, Shenzhen, HK
+
+The Pearl River Delta is a different country from Beijing in almost every respect: subtropical, Cantonese, commercial, outward-facing, and much less interested in history. Both cities are easy, modern and comfortable. Neither is a "sights" destination.
+
+# Guangzhou 广州
+
+![](20261230-182321.webp "View from the top of Canton Tower")
+
+Dim sum 饮茶 yum cha is the thing. Morning tea 早茶 is a proper institution and the older restaurants fill with families from about 7am. Trolleys, bamboo steamers, endless tea. Go on a weekend morning, expect a wait, take a number. Panxi Restaurant 泮溪酒家 and Guangzhou Restaurant 广州酒家 are the famous old ones.
+
+Beyond that:
+
+- Shamian Island 沙面岛, the old foreign concession, with colonial buildings, banyan trees and no traffic. Lovely to wander for an hour or two.
+- Chen Clan Ancestral Hall 陈家祠, the best traditional Cantonese architecture in the city, covered in ceramic figurine ridges.
+- Canton Tower 广州塔 and the river at night.
+- Yuexiu Park 越秀公园 and the Nanyue King Museum 南越王博物馆, which has a genuinely excellent Han-dynasty tomb excavation underneath it.
+- The wholesale markets, which are the real character of the city. Qingping medicine market 清平中药材市场 is an experience.
+
+Language note: Cantonese 粤语 is the local language. Pretty much everyone under about fifty speaks Mandarin fine. Older shopkeepers sometimes may genuinely struggle. Learning 唔該 m̀h'gōi (thanks/excuse me) and 多謝 dōjeh will get you big smiles.
+
+It is hot and humid most of the year. November to February is the comfortable window.
+
+![](20261230-182348.webp)
+
+# Shenzhen 甚至
+
+![](20261230-182438.webp)
+
+Forty years ago this was fishing villages and farmland. Now it's a city of 17-ish million and the hardware capital of the planet. There is essentially no old town and no history.
+
+What's worth your time:
+
+- Huaqiangbei 华强北, the electronics markets. Multi-storey buildings packed with stalls selling components, phone parts, dev boards, drones, every cable ever made. As someone doing a computing degree I found this genuinely thrilling and lost most of a day in there. Bargain, check everything works before you pay, and assume some of it is counterfeit.
+- OCT-LOFT 华侨城创意文化园, a converted factory area with galleries, bookshops and coffee. The nicest few hours in the city.
+- Shenzhen Bay Park 深圳湾公园 for the walk along the water looking across at Hong Kong.
+- Dameisha / Xichong beaches out east, which are decent.
+- Dafen Oil Painting Village 大芬油画村, where a significant chunk of the world's reproduction oil paintings are made. Strange and fascinating.
+
+Shenzhen is known as a migrant city, so almost everyone speaks Mandarin and almost nobody is from there. It's the youngest big city in China by average age and it feels like it.
+
+Crossing to Hong Kong. Several land crossings, with Futian 福田 and Luohu 罗湖 the convenient ones, plus the airport ferry. It is a full immigration crossing: you exit mainland China and enter Hong Kong, so if you're on the 30-day visa-free entry you've used it up and re-entering starts a new one. Check the current rules before you plan a loop. The crossing itself takes 30–60 minutes depending on queues, and Futian puts you straight onto the Hong Kong MTR.
+
+# The far west and north: Dunhuang, Altay, Hohhot
+
+# Dunhuang 敦煌
+
+![](20261230-182643.webp "Camel traffic light in Dunhuang")
+
+An oasis town in the Gobi, in western Gansu, on the old Silk Road. One of my favourite places in the whole country.
+
+- The Mogao Caves 莫高窟 are the reason to come. Nearly 500 caves cut into a cliff over a thousand years, filled with Buddhist murals and sculpture, and the art changes visibly as you move through the dynasties. You must book in advance, and tickets for the full tour sell out well ahead in summer. You go in a timed group with a guide, see eight or so caves of their choosing, and photography is banned inside, which is correct and which everybody respects. English-language tours run at set times, book that specific slot. Allow most of a day including the digital centre film at the start.
+- Mingsha Shan 鸣沙山 and Crescent Lake 月牙泉, the singing sand dunes with a crescent-shaped spring at the bottom that somehow hasn't been buried in two thousand years. Hire the orange boot covers, climb a dune for sunset. It's touristy as anything and still extraordinary. Camel rides available if that's your thing.
+- Yumen Pass 玉门关 and the Yadan badlands 雅丹地质公园, a few hours out into the desert. Empty, enormous, and the Yadan wind-carved rock formations at sunset are spectacular. Needs a car or a tour.
+- The night market in town is fun and does good lamb skewers and apricot juice.
+
+Getting there: fly into Dunhuang, or take the train from Lanzhou or Xi'an, which is long but goes through good scenery. Summer is peak and hot, and shoulder season is far better. Big temperature swings between day and night, so bring layers even in summer.
+
+![](20261230-182724.webp)
+
+# Altay 阿尔泰, northern Xinjiang
+
+![](20261230-182809.webp)
+
+![](20261230-182838.webp)
+
+A long way from anywhere, up in the far north of Xinjiang near the Kazakhstan, Russia and Mongolia borders. Mountains, forests, lakes, grasslands, Kazakh herders. It looks like Switzerland crossed with Mongolia and it is nothing like the rest of China.
+
+It got a wave of domestic tourism after a popular TV series set there, so it's busier than it was, but by Chinese standards it's still empty.
+
+- Kanas Lake 喀纳斯湖 is the famous one, a glacial lake in the mountains with forested slopes around it. Best in late September when the birches turn.
+- Hemu village 禾木村, a Tuvan log-cabin village in the valley. Mist in the mornings. Stay a night.
+- Burqin 布尔津 and the Five Coloured Beach 五彩滩 on the Irtysh River.
+- In winter it's a serious ski destination, and there's a reasonable claim that skiing was invented in this area.
+
+Practical realities of Xinjiang. There's a lot more security infrastructure than elsewhere in China. Expect ID checks on roads between towns, at hotel entrances, at transport hubs, and scanners at the entrance to shopping centres. As a foreign tourist you'll be waved through most of it, but it takes time, so build in buffers between things. Carry your passport physically at all times, no exceptions. Be respectful and low-key with photography, and don't photograph checkpoints, police or military.
+
+Not every hotel in the region can register foreign guests, and this is where I'd be most careful about booking ahead through a platform that confirms they take foreigners.
+
+Distances are enormous. Xinjiang is bigger than Queensland and the Altay region alone will eat a week. Fly into Ürümqi then onward to Altay or Kanas, or be prepared for very long drives.
+
+![](20261230-182922.webp)
+
+# Hohhot 呼和浩特， Inner Mongolia
+
+The provincial capital, and most people use it as a gateway to the grasslands rather than a destination.
+
+In the city:
+
+- Dazhao Temple 大召寺 and the surrounding old town, Tibetan Buddhist with Mongol and Chinese elements layered together.
+- Five Pagoda Temple 五塔寺, which has a Mongolian-script astronomical chart on the back wall that's one of the few of its kind.
+- The Inner Mongolia Museum 内蒙古博物院, which is good, free, and has a serious dinosaur collection.
+
+The real draw is the grasslands 草原 a couple of hours north, in summer only (they're brown and bleak otherwise). You can do an organised overnight in a yurt 蒙古包 with horse riding, wrestling, a lamb dinner and far too much milk liquor. It's packaged and a bit staged, and I enjoyed it anyway. Xilamuren 希拉穆仁 is the closest and most touristy, Gegentala 格根塔拉 and Huitengxile 辉腾锡勒 are further and better.
+
+The Kubuqi desert 库布齐沙漠 at Xiangshawan is the other direction and does dune buggies and sandboarding.
+
+Food is a genuine change of pace: hand-grabbed mutton 手把肉, 烧麦 shāomài (open-topped dumplings, a Hohhot speciality eaten for breakfast with vinegar and tea), milk tea 奶茶 which is salty and takes adjusting to, and various milk curds and cheeses you won't find elsewhere in China.
+
+# Tibet
+
+The hardest trip to organise and the one I think about most. It is not like anywhere else in China, or anywhere else I have been.
+
+# Permits
+
+Tibet Autonomous Region is the one part of the country where independent travel by foreigners isn't allowed. The rules as they stood when I went:
+
+- You need a Tibet Travel Permit 入藏函 on top of your visa or visa-free entry. You can't apply for it yourself; a registered Tibetan travel agency does it for you, which takes 1–3 weeks.
+- You must be on an organised tour with a licensed guide for the whole time, with a pre-approved itinerary. You can be a group of one, and plenty of agencies will run a "private tour" that's just you, a guide and a driver, which is what I'd suggest.
+- You cannot board the flight or the train to Lhasa without the physical permit in hand, and the agency has to courier it to your hotel before you travel.
+- Going beyond Lhasa (to Shigatse, Everest Base Camp, Mount Kailash) needs additional permits, the Alien's Travel Permit and others, arranged by the same agency.
+- The region closes to foreigners entirely for parts of the year, most reliably around late February and March. Plan around it.
+
+All of this can change at short notice. Use an agency with a decent reputation, book well ahead, and don't build a tight itinerary around getting in.
+
+# Getting there
+
+Fly (two hours from Chengdu, which is the cheapest gateway) or take the Qinghai-Tibet railway from Xining, which is 21 hours, the highest railway in the world, and a spectacular ride through the Tibetan plateau. Carriages are pressurised with oxygen available at each berth.
+
+The train is the better choice for altitude reasons: you acclimatise gradually rather than stepping off a plane at 3650 m. If you fly, plan to do nothing at all on your first day.
+
+# Altitude (be careful!)
+
+Lhasa is at about 3,650 m. Shigatse is higher at around 3,840 m, and if you're going towards Everest you'll go much higher again.
+
+Altitude sickness isn't about fitness and being 22 doesn't protect you. I was fine and I watched other people in my group be very much not fine. Drink much more water than feels necessary, avoid alcohol for the first few days, and go easy on big meals. Take it easy, because the higher altitude you go, the harder it’ll be to do things like walking up a small flight of stairs. 
+
+# Lhasa 拉萨
+
+![](20261230-182947.webp "Potala Palace, Lhasa")
+
+- The Potala Palace 布达拉宫 is as overwhelming in person as you'd hope. Tickets are tightly limited and allocated through your agency, and you get a strict one-hour window inside once you're past the entrance. The climb up is steep and at altitude, so take it slowly. Photography is banned inside the chapels.
+- Jokhang Temple 大昭寺 is the most sacred temple in Tibetan Buddhism and, for me, the more affecting of the two. Pilgrims prostrating in front of it, yak butter lamps, centuries of smoke.
+- The Barkhor 八廓街, the pilgrimage circuit around the Jokhang. Walk it clockwise, as everyone does, in the early morning when it's full of pilgrims rather than shoppers. This was the single best hour of my time in Tibet.
+- Sera Monastery 色拉寺 for the afternoon debating sessions in the courtyard, where monks debate doctrine with theatrical clapping and gesturing. Scheduled, touristed, and still great.
+- Drepung Monastery 哲蚌寺 up on the hillside, bigger and quieter.
+
+![](20261230-183124.webp)
+
+# Shigatse 日嘎则
+
+![](20261230-183146.webp)
+
+![](20261230-183156.webp)
+
+About five hours west of Lhasa by road, and the traditional seat of the Panchen Lama.
+
+Tashilhunpo Monastery 扎什伦布寺 is the reason to go: a huge monastery complex with a 26-metre gilded Maitreya Buddha, and far fewer visitors than anything in Lhasa. Allow a half day and just wander through the chapels and up the lanes between the buildings.
+
+The drive itself is the other reason: Yamdrok Lake 羊卓雍错, Karola Glacier, high passes with prayer flags, and the Gyantse Kumbum 江孜白居寺 stupa en route if your itinerary includes it. Ask your agency for the scenic Friendship Highway route rather than the fast one.
+
+Shigatse is also the staging point for Everest Base Camp on the Tibetan side, which needs more permits and more days.
+
+# Everest Base Camp
+
+Speaks for itself
+
+![](20261230-183230.webp)
+
+![](20261230-183304.webp)
+
+![](20261230-183317.webp)
+
+# Etiquette
+
+- Walk clockwise around temples, stupas, mani stones, and prayer wheels
+- Ask before photographing people, it’s okay if they say no
+- Never photograph inside temples or other significant sites where it’s prohibited (there is usually clear signage in places where photos aren’t allowed)
+- Don’t photograph military or police
+- Don’t discuss politics, the Dalai Lama, or anything adjacent with Tibetan people. You can get them in serious trouble and they **cannot speak freely**.
+- Dress modestly in monasteries, remove hats, don’t point your feet at altars or images
+- Small notes are useful for leaving offerings
+
+It can be expensive relative to the rest of China because of the mandatory tour structure. 
+
+# Other places
+
+# Guilin and Yangshuo
+
+The karst mountains on the 20元 note. One of the most beautiful places in the country and also one of the most touristy. The Li River cruise is standard, but the better version is to hire a bike/scooter around Yangshuo for a few days
+
+# Yunnan 云南
+
+Kunming, Dali, Lijiang, Shangri-La, and the rice terraces at Yuanyang. It’s one of the best provinces in China if you are taking a longer trip. Ethnic minority cultures, mountains, good weather, and easy travel
+
+# Zhangjiajie 张家界
+
+The “avatar mountains” (sandstone pillars). Spectacular photos, but often a lot of crowds and queueing.
+
+# Hangzhou 杭州 and Suzhou 苏州
+
+The classic Jiangnan pairing. West lake and the Suzhou gardens. Beautiful and extremely crowded, but an easy add-on to Shanghai
+
+# Huangshan 黄山 (Yellow mountains)
+
+Granite peaks and sea-of-cloud sunrises. Stay overnight on the mountain so you’re there for sunrise. Book accommodation way ahead.
+
+# Harbin 哈尔滨
+
+Go in January for the Ice Festival. Russian architecture, enormous illuminated ice sculptures, and -25 degrees. All my 东北 friends insist it’s worth the cold. 
+
+# Pingyao 平遥
+
+A fully walled Ming/Qing town in Shanxi. Best-preserved old town in China, but it’s entirely geared to tourism nowadays.
+
+# Kashgar 喀什
+
+Southern Xinjiang. Old city, Sunday livestock market, Karakoram Highway towards Pakistan. One of the most extraordinary places in all of China, extremely different to the rest of the country. Heavier security than the north, just check up on the current situation before you go.
+
+# Qinghai 青海
+
+Qinghai Lake, the Tibetan areas outside the TAR that don’t need permits. This is how you can see Tibetan culture without the tour requirement.
+
+# Hainan 海南
+
+Tropical island, like China’s Hawaii. Sanya is like the Gold Coast, in both good and bad ways. Find if you want a beach, not really a cultural trip.
+
+# Chaoshan 潮汕 (Shantou/Chaozhou)
+
+In eastern Guangdong, FANTASTIC FOOD!!! Not too much else to it.
+
+# Fujian 附件
+
+The tulou roundhouses and Xiamen/Gulangyu
+
+# Datong 大同
+
+In Shanxi. Yungang Grottoes and Hanging Monastery, kind of comparably to Mogao (although not as cool in my opinion), and much easier to get to from Beijing.
+
+# Last thoughts
+
+The gap between what people back home think China is like and what it's actually like on the ground is massive. It's not a grim monolith, nor is it all traditional teahouses and lanterns. It's a massive, diverse place full of welcoming locals getting on with life, and most people will be stoked you came over to visit!
+
+Head off the beaten track a bit, try the food you can't quite identify, and learn just enough Mandarin to order a coffee or breakfast. You'll have an absolute blast! :)
